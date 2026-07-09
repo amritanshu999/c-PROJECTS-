@@ -10,6 +10,7 @@
 
   <ItemGroup>
     <Compile Remove="AddTwoNumbers\**\*.cs" />
+    <Compile Remove="warm-up\**\*.cs" />
   </ItemGroup>
 
 </Project>

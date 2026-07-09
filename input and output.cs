@@ -1,7 +1,7 @@
 using System;
-class InputOutputExample
+class Program
 {
-    static void Run()
+    static void Main()
     {
         Console.WriteLine("Write your name:");
         string userName = Console.ReadLine() ?? "";
